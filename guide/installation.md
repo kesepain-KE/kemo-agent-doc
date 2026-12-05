@@ -145,8 +145,8 @@ PowerShell 使用 `cd D:\kemo-agent` 或 `Set-Location D:\kemo-agent`。`cd /d .
 
 更新器备份不包含 `users/`。更新前仍应单独备份 `.env`、整个 `users/` 和自建的 `message/out/` 平台模块；自建可执行插件也应另行保存，因为 `plugins/` 会与远程完全同步。更新成功后重启 kemo-agent 使运行中的服务加载新代码。
 
-::: tip APP 桥接拓展的激活状态
-以下规则只针对内置的 `global_expand/kemo_app/`：首次安装保持未激活；管理员显式激活后，`python update.py --module core` 和全量更新都会保留本地 `open_input=true`。更新复制期间即使设备 Token、用户或上游地址等 readiness 条件暂时校验失败，也不会要求重新激活；管理员显式执行 `stop` / `deactivate` 后则仍保持停用，不会被更新器自动开启。
+::: tip Kemo Bridge 互联拓展的激活状态
+以下规则只针对内置的 `expand/global/kemo_bridge/`（2.1.0 前名为 `kemo_app`）：首次安装保持未激活；管理员显式激活后，`python update.py --module core` 和全量更新都会保留本地激活选择。更新复制期间即使设备 Token、用户或上游地址等 readiness 条件暂时校验失败，也不会要求重新激活；管理员显式执行 `stop` / `deactivate` 后则仍保持停用，不会被更新器自动开启。旧 `kemo_app` 安装会由更新链路升级为 `kemo_bridge`。
 
-更新器保留的是管理员的激活选择，不会绕过实际启动检查。桥接进程启动时仍会验证本地配置是否完整；`config.json`、`users.json`、`credential_registry.json`、`_runtime.json`、`input_data.md` 和日志等本地配置、凭据与运行数据也不会被公开源码覆盖。
+更新器保留的是管理员的激活选择，不会绕过实际启动检查。桥接进程启动时仍会验证本地配置是否完整；本地配置、凭据、`_runtime.json`、`input_data.md` 和日志等运行数据也不会被公开源码覆盖。
 :::
