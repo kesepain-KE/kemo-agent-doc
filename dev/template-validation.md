@@ -14,7 +14,7 @@
 | 子代理 | `python -m tests.template_tests.agent --target users/<user>/agents/<name>` |
 | 拓展 | `python -m tests.template_tests.expand --target users/<user>/expand/<name>` |
 | 外部消息路由 | `python -m tests.template_tests.message --target message/out/<platform>` |
-| 感知 | `python -m tests.template_tests.sense --target global_sense/<name>` |
+| 感知 | `python -m tests.template_tests.sense --target sense/<name>` |
 | 技能 | `python -m tests.template_tests.skills --target users/<user>/user_skills/<scope>` |
 | 用户包 | `python -m tests.template_tests.user --target users/<name>` |
 

@@ -179,7 +179,7 @@ v1.1.0 起查询链路先经过查询规划（受控扩展 + 语义漂移过滤�
 
 kemo-agent 1.0.0 起把 kemo-graph 定位为**侧载的超级文档站**（外挂模式）：kemo-graph 项目本身提供文档库、上传、导入与检索能力；kemo-agent 通过全局拓展接入，只暴露注册表摘要并按需操作。
 
-- `global_expand/kemo_graph/` 注册文档库（`graph_config.json`，schema v2，Library ID + 绝对路径），执行状态、扫描、同步、构建和查询；
+- `expand/global/kemo_graph/` 注册文档库（`graph_config.json`，schema v2，Library ID + 绝对路径），执行状态、扫描、同步、构建和查询；
 - `plugins/kemo_graph/` 引导插件只读本地注册表，生成规范 `expand_call` 参数；
 - 不替换、不增强、不缩减 kemo-agent 的知识库或记忆；无专用 Prompt 段；无后台自动同步任务，更新必须由用户主动要求。
 

@@ -21,7 +21,7 @@ python user_create.py
 
 ## Provider 配置
 
-每个用户的 `user_config.json` 可选择 `kemo` 或 `chat` Provider。用户文件中的 `provider.api_key` 优先；为空时才读取 `.env` 中对应的环境变量。
+每个用户的 `user_config.yaml` 可选择 `kemo` 或 `chat` Provider。用户文件中的 `provider.api_key` 优先；为空时才读取 `.env` 中对应的环境变量。
 
 使用 `kemo` 模式前先启动 Kemo Gateway，并确认目标 Provider、模型和网关调用密钥均已配置。
 当前网关默认协议根地址为 `http://127.0.0.1:7531`，不要附加 `/v1`。保存有效的 Kemo 配置后，

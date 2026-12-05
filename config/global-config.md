@@ -1,6 +1,6 @@
 # 全局配置
 
-全局默认值位于 `config/global_config.json`。除用户专属段外，用户配置会在其上进行对象深合并。
+全局默认值位于 `config/global_config.yaml`（2.0.0 起使用 YAML，旧 `global_config.json` 不再读取）。除用户专属段外，用户配置会在其上进行对象深合并。
 
 ## 顶层配置段
 
@@ -12,7 +12,7 @@
 | `history` | object | 最近完整 3 轮 | 历史保留和连续失败阈值 |
 | `history_summary` | object | 5 秒轮询，最多重试 5 次 | 已关闭会话的后台标题与摘要任务 |
 | `prompt` | object | 多段字符预算 | PromptBundle 截断与注入模式 |
-| `memory` | object | SQLite schema v1 | 记忆提取、注入和档位规则 |
+| `memory` | object | SQLite schema v3 | 记忆提取、注入和档位规则 |
 | `agent_runtime` | object | 队列 50，超时 600 秒 | 子代理运行时 |
 | `task_plan` | object | 最多 20 步 | 任务计划全局限制 |
 | `cron` | object | 启用，30 秒轮询 | 调度与拥塞退避 |

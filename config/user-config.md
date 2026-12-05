@@ -1,6 +1,6 @@
 # 用户配置
 
-每个用户的配置位于 `users/<name>/user_config.json`。它保存 Provider 选择和资源授权，不应与 Web 登录账号混淆。
+每个用户的配置位于 `users/<name>/user_config.yaml`（2.0.0 起使用 YAML，旧 `user_config.json` 不再读取）。它保存 Provider 选择和资源授权，不应与 Web 登录账号混淆。
 
 ## 用户专属段
 
@@ -23,6 +23,7 @@
 | `knowledge.use_shared` | boolean | `true` | 使用共享知识层 |
 | `knowledge.use_global` | boolean | `true` | 使用全局知识层 |
 | `plugins.whitelist` | array | `[]` | 主智能体可执行插件 |
+| `plugins.permissions` | array | `[]` | 允许的插件权限类别（read/write/delete/external），空数组表示全部开启 |
 
 空白名单 `[]` 表示全量允许；非空数组按资源 ID 精确匹配。`"*"` 不是主配置协议中的通配符。
 

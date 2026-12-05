@@ -17,8 +17,8 @@ kemo-agent 是事件驱动的多用户运行时。Web、CLI、消息和 Cron 最
 | `users/` | 用户独立配置、历史、记忆、知识、任务和文件 |
 | `runtime/` | 自动生成的 SQLite 结构化运行日志，不纳入 Git |
 | `global_knowledge/` / `shared_knowledge/` | 分层知识 |
-| `global_sense/` | 全局感知模块 |
-| `global_expand/` / `shared_expand/` | 全局与共享拓展 |
+| `sense/` | 全局感知模块 |
+| `expand/global/` / `expand/share/` | 全局与共享拓展 |
 | `template/` | 用户、代理、技能、拓展、感知和任务骨架 |
 | `update/` | 更新板块实现（update.py 的 4 板块：core / agents / plugins / web） |
 | `events.py` | 统一运行事件类型定义（text_delta / tool_call_result / usage / error / done） |

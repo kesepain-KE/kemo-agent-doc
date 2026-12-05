@@ -27,7 +27,7 @@
 
 ## Kemo Graph 外挂
 
-Kemo Graph 不再是独立 Prompt 段，也不替换、增强或缩减任何知识或记忆层。若管理员在 `global_expand/kemo_graph/graph_config.json` 注册文档库并激活，其注册表目录摘要只按普通 `[expand_data][global:kemo_graph]` 注入（属于第 15 段内容）。查询、同步、构建必须由用户明确要求，通过 `expand_call(scope="global", module="kemo_graph", ...)` 执行；三层知识库与四档记忆始终本地注入。
+Kemo Graph 不再是独立 Prompt 段，也不替换、增强或缩减任何知识或记忆层。若管理员在 `expand/global/kemo_graph/graph_config.json` 注册文档库并激活，其注册表目录摘要只按普通 `[expand_data][global:kemo_graph]` 注入（属于第 15 段内容）。查询、同步、构建必须由用户明确要求，通过 `expand_call(scope="global", module="kemo_graph", ...)` 执行；三层知识库与四档记忆始终本地注入。
 
 
 ## 动态段生命周期与三态注入（v1.0.3 / v1.0.5 起）
