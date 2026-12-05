@@ -30,10 +30,10 @@ kemo-agent 不是一座孤岛。围绕它，几个独立维护、通过稳定协
 |---|---|
 | [kemo-adapter-api](https://github.com/kesepain-KE/kemo-adapter-api) | Kemo Provider Gateway：统一多厂商模型发现、流式响应、工具调用、能力声明、多模态 Asset 与 Token 计量，为 kemo-agent 提供一致的模型服务边界。 |
 | [kemo-graph](https://github.com/kesepain-KE/kemo-graph) | 知识图谱与 RAG 检索项目，可外挂为 kemo-agent 的超级文档站，通过 `expand_call` 按需查询、同步与维护。 |
-| [kemo-agent-app](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端：连接 kemo-agent 与 Kemo 网关后，对话、任务、文件、拓展感知与配置管理都可以在手机上继续。 |
+| [kemo-agent-app](https://github.com/kesepain-KE/kemo-agent-app) | kemo-agent 的 Android 生态客户端：通过 Kemo Bridge 手机绑定连接 kemo-agent 后，对话、任务、文件、知识库与配置管理都可以在手机上继续。 |
 | [kemo-agent-doc](https://github.com/kesepain-KE/kemo-agent-doc) | 本文档站：安装、配置、使用与扩展开发指南。 |
 
-移动端与智能体互联通过 kemo-agent 内的 `kemo_bridge` 全局拓展完成（2.1.0 前名为 `kemo_app`）：它在单一端口连接手机工作台与其他 kemo-agent 实例，按通道和本地用户绑定隔离身份及能力，提供独立的 HTTP/SSE/WebSocket 桥接服务（两级认证、流式对话与运行中引导、历史与归档续读、任务与定时、文件传输上限 80 MiB、在线设备统计、互联凭据轮换）。
+移动端与智能体互联通过 kemo-agent 内的 `kemo_bridge` 全局拓展完成（2.1.0 前名为 `kemo_app`）：它在单一端口连接手机工作台与其他 kemo-agent 实例，按通道和本地用户绑定隔离身份及能力，提供独立的 HTTP/SSE/WebSocket 桥接服务（绑定 UUID 与连接密钥认证、流式对话与运行中引导、历史与归档续读、任务与定时、文件传输上限 80 MiB、在线设备统计、互联凭据轮换）。
 
 ## 当前状态
 
