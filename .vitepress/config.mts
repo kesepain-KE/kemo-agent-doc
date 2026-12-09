@@ -42,6 +42,7 @@ export default defineConfig({
         text: '更新说明',
         collapsed: false,
         items: [
+          { text: 'v2.2.0 更新说明', link: '/releases/release-2.2.0' },
           { text: 'v2.1.0 更新说明', link: '/releases/release-2.1.0' },
           { text: 'v2.0.0 更新说明', link: '/releases/release-2.0.0' },
           { text: 'v1.5.2 更新说明', link: '/releases/release-1.5.2' },
@@ -102,6 +103,7 @@ export default defineConfig({
           { text: '定时任务', link: '/usage/cron-tasks' },
           { text: '子代理', link: '/usage/sub-agents' },
           { text: '感知与拓展', link: '/usage/sense-expand' },
+          { text: '能力市场', link: '/usage/capability-market' },
           { text: '消息平台接入', link: '/usage/message-platform' }
         ]
       },

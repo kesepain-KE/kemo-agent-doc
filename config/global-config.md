@@ -54,7 +54,8 @@
 | `agents.max_rounds` | integer | `80` | 临时上下文工作区最大轮数 |
 | `agents.rounds_after_compression` | integer | `20` | 压缩后保留轮数 |
 | `agents.token_limit` | integer | `1000000` | Token 总上限 |
-| `agents.token_compression_ratio` | number | `0.3` | 输入预算比例 |
+| `agents.token_compression_ratio` | number | `0.3` | 有效历史 Token 的软目标比例 |
+| `agents.max_active_context_tokens` | integer | `272000` | 活跃上下文软上限；自动压缩阈值取有效输入容量的 80% 与此值的较小值，设为 `0` 时仅按容量比例 |
 | `agents.important_memory_review_hours` | number | `3` | 临时重要记忆巡检间隔 |
 | `agents.daily_memory_review_time` | string | `"02:00"` | 每日记忆整理时间 |
 
