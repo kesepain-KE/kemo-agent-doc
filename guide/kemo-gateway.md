@@ -1,6 +1,6 @@
 # 接入 Kemo Gateway
 
-[Kemo Gateway](https://github.com/kesepain-KE/kemo-adapter-api) 是 `provider.type=kemo` 对应的原生模型网关，当前版本 `2.1.0`。它把不同厂商的鉴权、请求格式、流式事件、工具调用、错误和 Token 计量统一封装在内置适配器与高级插件中；kemo-agent 只面对 Kemo Protocol `2.0`。
+[Kemo Gateway](https://github.com/kesepain-KE/kemo-adapter-api) 是 `provider.type=kemo` 对应的原生模型网关，当前版本 `2.2.0`。它把不同厂商的鉴权、请求格式、流式事件、工具调用、错误和 Token 计量统一封装在内置适配器与高级插件中；kemo-agent 只面对 Kemo Protocol `2.0`。
 
 本页只说明 **kemo-agent 如何连接网关**。网关部署、连接管理和完整公开协议以
 [网关 README](https://github.com/kesepain-KE/kemo-adapter-api/blob/main/README.md)、
@@ -26,6 +26,12 @@ kemo-agent
 kemo-agent 负责组织多轮输入、执行本地工具并把工具结果送入下一次模型请求。网关和厂商适配器只负责声明与翻译工具调用，不会替智能体执行工具。
 
 网关 2.x 的配置统一为 `gateway.yaml`（参考 `gateway.yaml.example`），网页控制台与智能体使用同一份配置。模型目录由 catalog 子包管理，调用密钥与权限由 access 子包管理；上游连接集中维护提供商地址、密钥与附加参数，六十余家提供商预置模板开箱可用。高级插件可以把已授权的本机 CLI、账号或其他模型来源接入同一模型目录；其他 Kemo 2.0 网关或归档 1.0 服务也可以作为上游导入能力。
+
+## 总览与请求趋势
+
+总览先加载请求次数、Token 总量、缓存命中率和成功率，再加载默认 26 周的请求趋势。页面可见时每 60 秒依次刷新控制台状态、统计卡片和当前时段；刷新期间保留已显示的数据，固定历史时段不自动刷新。
+
+趋势聚合结果在网关进程内短暂复用，同一范围的并发请求共用一次计算。缓存到期后先检查是否有新的业务调用，没有变化时不再扫描历史用量正文；点击“刷新”会主动重新查询所选时段。统计仍直接基于持久化 Attempt，重试分别计数，模型测试和能力探测不计入业务趋势。
 
 ## 连接前提
 
