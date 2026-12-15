@@ -1,6 +1,6 @@
 # 接入 Kemo Gateway
 
-[Kemo Gateway](https://github.com/kesepain-KE/kemo-adapter-api) 是 `provider.type=kemo` 对应的原生模型网关，当前版本 `2.2.0`。它把不同厂商的鉴权、请求格式、流式事件、工具调用、错误和 Token 计量统一封装在内置适配器与高级插件中；kemo-agent 只面对 Kemo Protocol `2.0`。
+[Kemo Gateway](https://github.com/kesepain-KE/kemo-adapter-api) 是 `provider.type=kemo` 对应的原生模型网关，当前版本 `2.3.0`。它把不同厂商的鉴权、请求格式、流式事件、工具调用、错误和 Token 计量统一封装在内置适配器与高级插件中；kemo-agent 只面对 Kemo Protocol `2.0`。
 
 本页只说明 **kemo-agent 如何连接网关**。网关部署、连接管理和完整公开协议以
 [网关 README](https://github.com/kesepain-KE/kemo-adapter-api/blob/main/README.md)、
@@ -156,6 +156,14 @@ X-Kemo-Protocol-Version: 2.0
 ```
 
 网关不执行工具；kemo-agent 也不会绕过网关能力声明猜测模型支持工具。
+
+### 2.3.0 的工具续接与传输修复
+
+网关 2.3.0 收紧工具调用的续接合同：原生调用 ID 或名称缺失、重复，或已发布参数片段后身份发生变化，都会明确拒绝，不再生成可执行的半截工具调用。输出被截断或终态不完整时，不会发布 `tool_call.completed`；空白正文、只有推理摘要或缺失工具调用的响应也不再误判为成功完成。
+
+对声明支持推理内容回放的单一路由，网关可按目录版本绑定推理与工具续接上下文；路由、凭据或调用方变化时拒绝沿用旧作用域，不跨会话、客户端或模型静默重放。
+
+上游 SSE 解析按单个事件限制体积，正确处理跨 HTTP 分片的 CR/LF 分隔符、多事件合并和注释心跳，避免把分片边界误判为截断或超限。Kemo 对外协议仍为 `2.0`。
 
 ## 凭据冷却与路由
 
