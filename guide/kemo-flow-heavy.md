@@ -15,19 +15,13 @@
 
 ## 获取与校验
 
-主分支推送后，GitHub Actions 会执行测试、多平台打包、隔离安装验收和 SHA256 校验，并把发行物保存为 Actions Artifacts：
-
-- Windows 工件：`kemo-flow-heavy-windows-x64`
-- Linux 工件：`kemo-flow-heavy-linux-x64`
-- 校验和工件：`release-checksums`
-
-从[最新 Distribution 运行](https://github.com/kesepain-KE/kemo-flow-heavy/actions/workflows/tauri.yml)进入对应提交，下载全部三个工件并合并到同一目录，然后执行：
+当前正式版本为 [v0.1.0](https://github.com/kesepain-KE/kemo-flow-heavy/releases/tag/v0.1.0)。从 Releases 页面下载所需发行物和 `SHA256SUMS.txt`，放在同一目录后执行：
 
 ```sh
 sha256sum --strict --check SHA256SUMS.txt
 ```
 
-`v*` 版本标签才会额外生成 Draft Release；普通主分支推送不会自动公开发布。当前安装程序没有代码签名，Windows 可能显示未知发布者提示。桌面自动更新尚未纳入范围，升级采用下载新版本后覆盖安装。
+主分支推送后，GitHub Actions 只生成 Actions Artifacts；推送 `v*` 标签会重新测试和打包，校验通过后生成 Release 草稿，由维护者核对附件并公开发布。`v0.1.0` 已正式发布。当前安装程序没有代码签名，Windows 可能显示未知发布者提示。桌面自动更新尚未纳入范围，升级采用下载新版本后覆盖安装。
 
 ## 首次启动
 
