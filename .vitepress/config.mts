@@ -35,6 +35,7 @@ export default defineConfig({
           { text: '首次运行', link: '/guide/first-run' },
           { text: 'Kemo 网关接入', link: '/guide/kemo-gateway' },
           { text: 'kemo-graph 图谱与检索项目', link: '/guide/kemo-graph' },
+          { text: 'kemo-flow-heavy 工作流与桌面发行', link: '/guide/kemo-flow-heavy' },
           { text: 'kemo-agent-app 移动客户端', link: '/guide/kemo-agent-app' }
         ]
       },
