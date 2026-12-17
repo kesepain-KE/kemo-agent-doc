@@ -48,3 +48,9 @@ RouteResult 到达终态后调用可选 `finalize()`。文件 Transport 用它�
 ::: warning 文件插件代码
 RuntimeHost 只加载 `message.json` 声明的 input、output 和 detect 模块。不要把未审查代码放进这些入口。
 :::
+
+## 消息回执事务（2.3.2 起）
+
+消息幂等状态位于每用户 `history/cards.sqlite3` 的 `message_processed_messages` 表，与 RAW/VIEW 历史分开。`ProcessedMessageStore` 保留用户锁、幂等键归一化、终态校验和中断不重放规则，具体认领、批量完成、读取与恢复操作由 `run.cards.MessageReceipts` 执行。
+
+批量查重与认领、完成前的缺键检查、状态更新与容量清理分别在同一写事务内完成；清理不删除进行中记录。宿主重启时遗留的 `processing` 记录标记为失败，不自动重放可能有副作用的消息。表结构仍由 `run/cards/schema.py` 管理。

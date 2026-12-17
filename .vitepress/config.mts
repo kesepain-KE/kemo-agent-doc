@@ -43,6 +43,7 @@ export default defineConfig({
         text: '更新说明',
         collapsed: false,
         items: [
+          { text: 'v2.3.2 更新说明', link: '/releases/release-2.3.2' },
           { text: 'v2.3.1 更新说明', link: '/releases/release-2.3.1' },
           { text: 'v2.3.0 更新说明', link: '/releases/release-2.3.0' },
           { text: 'v2.2.0 更新说明', link: '/releases/release-2.2.0' },
