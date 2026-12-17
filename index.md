@@ -13,6 +13,9 @@ hero:
       text: 快速开始
       link: /guide/getting-started
     - theme: alt
+      text: v2.3.2 更新说明
+      link: /releases/release-2.3.2
+    - theme: alt
       text: GitHub
       link: https://github.com/kesepain-KE/kemo-agent
 
@@ -77,6 +80,13 @@ import { withBase } from 'vitepress'
 <p class="home-lead">网页端围绕真实使用过程组织：流式对话、历史、记忆、知识、任务、文件、扩展能力与运行状态都在同一处。</p>
 
 <img class="workbench-shot" :src="withBase('/kemo-web-UI.png')" alt="kemo-agent Web UI 截图">
+
+</section>
+
+<section class="home-section">
+
+## 当前稳定版 v2.3.2
+<p class="home-lead">Todo 无清单可直接创建，编辑与重发完整继承附件，撤回按整合 ID 精确定位；运行时边界、CLI Cron 停止语义与分级验收同步完善。<a href="/releases/release-2.3.2">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v2.3.2">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。</p>
 
 </section>
 

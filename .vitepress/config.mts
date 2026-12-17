@@ -22,6 +22,7 @@ export default defineConfig({
       { text: '配置', link: '/config/global-config' },
       { text: '开发', link: '/dev/architecture' },
       { text: '原理', link: '/internals/runtime' },
+      { text: '更新说明', link: '/releases/release-2.3.2' },
       { text: 'GitHub', link: 'https://github.com/kesepain-KE/kemo-agent' }
     ],
     sidebar: [
