@@ -4,7 +4,7 @@
 
 v2.3.2 收紧了几条日常运行中最容易产生重复操作或错误重发的边界：Todo 不再要求先查清单再建单；编辑、重试和重新生成会完整继承初始附件，并在撤回与发送前两次核对文件内容；外部消息回执归入 CardStream 的事务边界。配置、记忆和工具实现进一步内部分解，公共门面保持不变，CLI Cron 则明确区分“停止扫描”与“所有工作真正退出”。
 
-版本面定档为 `2.3.2`，`core`、`agents`、`plugins`、`web` 四个组件同步。配套网关基线仍为 `kemo-adapter-api 2.3.0`，线路协议继续使用 Kemo 2.0。本版包含源码与文档更新，发布资产以 GitHub Release 页面为准。
+版本面定档为 `2.3.2`，`core`、`agents`、`plugins`、`web` 四个组件同步。配套网关基线仍为 `kemo-adapter-api 2.3.0`，线路协议继续使用 Kemo 2.0。Release ZIP、`SHA256SUMS`、两份 npm tarball 与 GHCR `2.3.2` / `latest` 镜像均已发布。三个渠道内嵌的 Release ZIP 保持同一 SHA-256：`59dcfb27130e0d0a0f5264fc6e7b587fa0664b4f19f703d9fbc4a2d95cdf94e9`。私有开发目录、Obsidian 图谱、用户数据和运行态文件不进入仓库或安装包。
 
 ## Todo 无清单直接创建
 
