@@ -6,26 +6,26 @@
 
 | 版本 | 文件 | 适用场景 |
 |---|---|---|
-| Windows 安装版 | `kemo-flow-heavy-0.2.0-windows-x64-setup.exe` | 普通用户双击安装 |
-| Windows 免安装版 | `kemo-flow-heavy-0.2.0-windows-x64-portable.zip` | 解压后直接运行 |
-| Windows 服务器版 | `kemo-flow-heavy-0.2.0-server-windows-x64.zip` | Windows 服务器与局域网部署 |
-| Linux 服务器版 | `kemo-flow-heavy-0.2.0-server-linux-x64.tar.gz` | Linux 长期后台运行 |
+| Windows 安装版 | `kemo-flow-heavy-0.2.1-windows-x64-setup.exe` | 普通用户双击安装 |
+| Windows 免安装版 | `kemo-flow-heavy-0.2.1-windows-x64-portable.zip` | 解压后直接运行 |
+| Windows 服务器版 | `kemo-flow-heavy-0.2.1-server-windows-x64.zip` | Windows 服务器与局域网部署 |
+| Linux 服务器版 | `kemo-flow-heavy-0.2.1-server-linux-x64.tar.gz` | Linux 长期后台运行 |
 
 程序内置基础运行环境，不要求普通用户预先安装 Node.js 或 Rust 工具链。智能体运行器属于可选能力，可按需安装。
 
-0.2.0 重点加强了运行可靠性与恢复边界：数据节点原子检查点、执行身份、外部操作去重账本、结果未知状态、恢复调度拆分，以及更明确的审批授权。工作台新增系统状态观察，可查看队列、待应答、结果未知、待恢复和资产用量。
+0.2.1 正式修复 Windows 任务栏固定入口的启动问题：桌面程序原生识别已绑定的便携部署，快捷方式直接启动 EXE，不再依赖 CMD 启动器；同时提供已有独立部署的正式绑定流程，并在配置、数据库与历史记录保护下完成发行包回归。
 
 当前定位仍是单用户、单宿主隔离试运行，不是无人值守生产放行。长时间运行与异机恢复仍待验收；结果未知的外部操作需先核对网关记录和交付文件，不要直接重复运行。详见[可靠性与回退说明](https://github.com/kesepain-KE/kemo-flow-heavy/blob/main/docs/KEMO-RELIABILITY.md)与[Studio 工作台指南](https://github.com/kesepain-KE/kemo-flow-heavy/blob/main/docs/KEMO-STUDIO.md)。
 
 ## 获取与校验
 
-当前正式版本为 [v0.2.0](https://github.com/kesepain-KE/kemo-flow-heavy/releases/tag/v0.2.0)。从该 Releases 页面下载所需发行物和 `SHA256SUMS.txt`，放在同一目录后执行：
+当前正式版本为 [v0.2.1](https://github.com/kesepain-KE/kemo-flow-heavy/releases/tag/v0.2.1)。从该 Releases 页面下载所需发行物和 `SHA256SUMS.txt`，放在同一目录后执行：
 
 ```sh
 sha256sum --strict --check SHA256SUMS.txt
 ```
 
-主分支推送后，GitHub Actions 只生成 Actions Artifacts；推送 `v*` 标签会重新测试和打包，校验通过后生成 Release 草稿，由维护者核对附件并公开发布。`v0.2.0` 已正式发布，四份发行物的公开下载已逐项通过 SHA256 校验。当前安装程序没有代码签名，Windows 可能显示未知发布者提示。桌面自动更新尚未纳入范围，升级采用下载新版本后覆盖安装。
+主分支推送后，GitHub Actions 只生成 Actions Artifacts；推送 `v*` 标签会重新测试和打包，校验通过后生成 Release 草稿，由维护者核对附件并公开发布。`v0.2.1` 已正式发布，四份发行物的公开下载已逐项通过 SHA256 校验。当前安装程序没有代码签名，Windows 可能显示未知发布者提示。桌面自动更新尚未纳入范围，升级采用下载新版本后覆盖安装。
 
 ## 首次启动
 
