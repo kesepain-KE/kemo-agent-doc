@@ -1,8 +1,8 @@
 # kemo-agent 文档站
 
-这是 kemo-agent 的 VitePress 文档站，当前同步至框架稳定版 **v2.3.2**。
+这是 kemo-agent 的 VitePress 文档站，当前同步至框架稳定版 **v3.0.0**。
 
-[正式发布与下载](https://github.com/kesepain-KE/kemo-agent/releases/tag/v2.3.2) · [v2.3.2 更新说明](https://kesepain-ke.github.io/kemo-agent-doc/releases/release-2.3.2.html)
+[正式发布与下载](https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.0.0) · [v3.0.0 更新说明](https://kesepain-ke.github.io/kemo-agent-doc/releases/release-3.0.0.html)
 
 [kemo-agent 项目](https://github.com/kesepain-KE/kemo-agent) · [在线说明文档](https://kesepain-ke.github.io/kemo-agent-doc/)
 

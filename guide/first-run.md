@@ -13,6 +13,8 @@
 
 内部用户对应 `users/<name>/` 工作空间，决定使用哪套人格、记忆、知识、历史和 Provider 配置。`WEB_USERNAME` / `WEB_PASSWORD` 则保护网页入口，两者不要混淆。
 
+首次建档必须选择记忆模式：`companion` 管理事实、关系与状态，`work` 只处理事实域。交互式创建会直接询问；非交互创建使用 `python user_create.py --yes --profile companion` 或 `python user_create.py --yes --profile work`。已有档案不会在启动时重新选择或覆盖模式。
+
 如果还没有内部用户，运行：
 
 ```bash

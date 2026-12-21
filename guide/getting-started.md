@@ -20,10 +20,11 @@ python setup.py
 
 `setup.py` 会检查 Python、安装依赖、从 `.env.example` 准备 `.env`、构建前端，并在没有用户时引导创建用户。
 
-不需要逐项确认时可使用：
+不需要逐项确认时必须显式选择记忆模式：
 
 ```bash
-python setup.py --yes
+python setup.py --yes --profile companion
+# 或 python setup.py --yes --profile work
 ```
 
 ## 启动 Web UI

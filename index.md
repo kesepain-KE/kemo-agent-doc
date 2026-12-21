@@ -13,8 +13,8 @@ hero:
       text: 快速开始
       link: /guide/getting-started
     - theme: alt
-      text: v2.3.2 更新说明
-      link: /releases/release-2.3.2
+      text: v3.0.0 更新说明
+      link: /releases/release-3.0.0
     - theme: alt
       text: GitHub
       link: https://github.com/kesepain-KE/kemo-agent
@@ -85,8 +85,8 @@ import { withBase } from 'vitepress'
 
 <section class="home-section">
 
-## 当前稳定版 v2.3.2
-<p class="home-lead">Todo 无清单可直接创建，编辑与重发完整继承附件，撤回按整合 ID 精确定位；运行时边界、CLI Cron 停止语义与分级验收同步完善。<a href="/releases/release-2.3.2">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v2.3.2">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。</p>
+## 当前稳定版 v3.0.0
+<p class="home-lead">记忆变为有证据、有期限、可溯源的连续理解，网页工作台重新组织对话、记忆、任务与运行状态；CardStream v10、Windows Shell 与四渠道发布链同步收紧。<a href="/releases/release-3.0.0">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.0.0">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。升级前请停写备份，首次建档需选择陪伴或工作模式。</p>
 
 </section>
 
