@@ -54,7 +54,7 @@ Windows / Linux 需要 Python 3.10+；npm 需要 Node 18+ 与可用的 Python �
 :::
 
 ::: tip 当前发布状态
-v3.0.0 已正式发布：[GitHub Release](https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.0.0) 提供 Release ZIP、`SHA256SUMS` 与两份 npm tarball；GHCR 提供 `3.0.0` 和 `latest` 镜像。Windows、Linux、npm 与 Docker 四条渠道均可使用。3.0.0 升级涉及 CardStream v10 与记忆 schema v6，更新前必须停止全部写进程，备份用户数据库及记忆控制水位。
+v3.1.0 已正式发布：[GitHub Release](https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.1.0) 提供 Release ZIP、`SHA256SUMS` 与两份 npm tarball；GHCR 提供 `3.1.0` 和 `latest` 镜像。Windows、Linux、npm 与 Docker 四条渠道均可使用。3.1.0 升级涉及 CardStream v11 与新增 Token 用量库，更新前必须停止全部写进程，备份历史库、用量库及各自 WAL/SHM；记忆数据库仍为 schema v6。
 :::
 
 ### 固定版本安装
@@ -62,11 +62,11 @@ v3.0.0 已正式发布：[GitHub Release](https://github.com/kesepain-KE/kemo-ag
 需要复现同一版本时，npm 使用版本化资产 URL，Docker 显式指定镜像标签：
 
 ```sh
-npm install -g https://github.com/kesepain-KE/kemo-agent/releases/download/v3.0.0/kemo-agent-npm.tgz
+npm install -g https://github.com/kesepain-KE/kemo-agent/releases/download/v3.1.0/kemo-agent-npm.tgz
 ```
 
 ```sh
-docker run --name kemo-agent -p 127.0.0.1:1357:1357 -v kemo-agent-data:/data ghcr.io/kesepain-ke/kemo-agent:3.0.0
+docker run --name kemo-agent -p 127.0.0.1:1357:1357 -v kemo-agent-data:/data ghcr.io/kesepain-ke/kemo-agent:3.1.0
 ```
 
 源码安装与 Release 部署使用不同更新器，不应交替管理同一安装。

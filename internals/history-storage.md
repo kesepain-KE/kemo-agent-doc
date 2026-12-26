@@ -6,7 +6,9 @@
 users/<user>/history/cards.sqlite3
 ```
 
-3.0.0 使用 CardStream schema v10。数据库启用 WAL、外键检查和 busy timeout；业务写入使用 `synchronous=FULL`，运行期只读查询连接用于减少长会话锁竞争。旧式 `history.sqlite3` 与历史窗口不作为新版运行合同，也不会自动导入。
+3.1.0 使用 CardStream schema v11。数据库启用 WAL、外键检查和 busy timeout；业务写入使用 `synchronous=FULL`，运行期只读查询连接用于减少长会话锁竞争。旧式 `history.sqlite3` 与历史窗口不作为新版运行合同，也不会自动导入。
+
+请求级 Token 用量保存在独立的 `users/<user>/runtime/token_usage.sqlite3`，schema v1；没有所属会话的独立任务也进入该库，不因此创建或迁移主历史库。两份库都应按同一用户备份和恢复。
 
 ## 数据表
 
@@ -30,6 +32,6 @@ Web 历史按 `integration_id` 与 `seq` 从 RAW 分页投影。标题、摘要�
 
 ## 恢复和备份
 
-v9 及更早库首次普通打开时会先备份再事务迁移到 v10，旧正文不批量改写。旧版程序不能直接打开已升级数据库；回滚必须使用匹配时间点的完整备份，不能只降程序或恢复部分库。
+v9、v10 及更早库首次普通打开时会先备份再事务迁移到 v11，旧正文不批量改写。v9/v10 会补齐引用字段、诊断表和计量结构；旧整合仅按已有登记回填一次历史估算，不从正文推算缺失请求。旧版程序不能直接打开已升级数据库；回滚必须使用匹配时间点的完整备份，不能只降程序或恢复部分库。
 
 运行中备份应使用 SQLite backup API。若使用普通文件复制，必须先停止框架，并同时处理 `cards.sqlite3`、`cards.sqlite3-wal` 和 `cards.sqlite3-shm`。记忆数据库还必须与 `improve/memory.control` 控制水位一起备份和恢复。

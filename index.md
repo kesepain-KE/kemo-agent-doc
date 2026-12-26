@@ -13,8 +13,8 @@ hero:
       text: 快速开始
       link: /guide/getting-started
     - theme: alt
-      text: v3.0.0 更新说明
-      link: /releases/release-3.0.0
+      text: v3.1.0 更新说明
+      link: /releases/release-3.1.0
     - theme: alt
       text: GitHub
       link: https://github.com/kesepain-KE/kemo-agent
@@ -85,8 +85,8 @@ import { withBase } from 'vitepress'
 
 <section class="home-section">
 
-## 当前稳定版 v3.0.0
-<p class="home-lead">记忆变为有证据、有期限、可溯源的连续理解，网页工作台重新组织对话、记忆、任务与运行状态；CardStream v10、Windows Shell 与四渠道发布链同步收紧。<a href="/releases/release-3.0.0">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.0.0">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。升级前请停写备份，首次建档需选择陪伴或工作模式。</p>
+## 当前稳定版 v3.1.0
+<p class="home-lead">记忆整理覆盖四层生命周期，热画像按来源版本分段失效；Token 消耗按请求独立记账，任务计划加入持久租约与会话写入锁。CardStream 升级 v11，网页历史、Bridge 移动接口与 App 会话重开同步完善。<a href="/releases/release-3.1.0">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.1.0">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。升级前请停写备份历史库与新增用量库，首次建档需选择陪伴或工作模式。</p>
 
 </section>
 

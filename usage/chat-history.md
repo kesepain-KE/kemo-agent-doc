@@ -73,3 +73,7 @@ CardStream 使用 `context_cards.created_at` 转换为北京时间日期，会�
 撤回接口要求 `expected_integration_id`，并结合轮数和原始输入核对目标。缺少 ID 是无效请求；旧 ID、轮数不匹配或重复撤回会冲突，不能误撤内容相同的另一轮。`prompt` 可为空，以支持纯附件消息。
 
 撤回只移除目标整合在前台的有效 VIEW 与 Token 占用，RAW 卡片和原始整合记录保留。编辑重发、重试和重新生成会按整合 ID 继承初始附件；附件选择在撤回前和发送前各校验一次，文件失效或 SHA-256 变化会阻止发送。
+
+## App 显式重开归档会话（3.1.0 起）
+
+App 可通过 Bridge 调用 `POST /v1/conversations/{session_id}/reopen`，显式重开同一用户的归档会话后再续发。重开不创建新会话、不更换 generation、不重放执行，也不修改历史 RAW；同 ID 的 Web 来源会话不会被一并改写。活跃运行、非法来源或忙碌会话会被拒绝。该接口需要 App 与 Bridge 版本配合，旧 Bridge 的降级行为应按实际组合验收。

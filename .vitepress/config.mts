@@ -22,7 +22,7 @@ export default defineConfig({
       { text: '配置', link: '/config/global-config' },
       { text: '开发', link: '/dev/architecture' },
       { text: '原理', link: '/internals/runtime' },
-      { text: '更新说明', link: '/releases/release-3.0.0' },
+      { text: '更新说明', link: '/releases/release-3.1.0' },
       { text: 'GitHub', link: 'https://github.com/kesepain-KE/kemo-agent' }
     ],
     sidebar: [
@@ -44,6 +44,7 @@ export default defineConfig({
         text: '更新说明',
         collapsed: false,
         items: [
+          { text: 'v3.1.0 更新说明', link: '/releases/release-3.1.0' },
           { text: 'v3.0.0 更新说明', link: '/releases/release-3.0.0' },
           { text: 'v2.3.2 更新说明', link: '/releases/release-2.3.2' },
           { text: 'v2.3.1 更新说明', link: '/releases/release-2.3.1' },
@@ -105,6 +106,7 @@ export default defineConfig({
           { text: '对话与历史', link: '/usage/chat-history' },
           { text: '知识库', link: '/usage/knowledge-base' },
           { text: '潮汐记忆系统', link: '/usage/memory-system' },
+          { text: 'Token 用量', link: '/usage/token-usage' },
           { text: '任务计划', link: '/usage/task-plan' },
           { text: '定时任务', link: '/usage/cron-tasks' },
           { text: '子代理', link: '/usage/sub-agents' },
