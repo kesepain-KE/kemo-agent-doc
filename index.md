@@ -79,7 +79,7 @@ import { withBase } from 'vitepress'
 
 <p class="home-lead">网页端围绕真实使用过程组织：流式对话、历史、记忆、知识、任务、文件、扩展能力与运行状态都在同一处。</p>
 
-<img class="workbench-shot" :src="withBase('/kemo-web-UI.png')" alt="kemo-agent Web UI 截图">
+<img class="workbench-shot" :src="withBase('/chat-home.png')" alt="kemo-agent Web UI 截图">
 
 </section>
 
