@@ -6,7 +6,7 @@
 users/<user>/history/cards.sqlite3
 ```
 
-3.1.0 使用 CardStream schema v11。数据库启用 WAL、外键检查和 busy timeout；业务写入使用 `synchronous=FULL`，运行期只读查询连接用于减少长会话锁竞争。旧式 `history.sqlite3` 与历史窗口不作为新版运行合同，也不会自动导入。
+3.2.0 使用 CardStream schema v13。数据库启用 WAL、外键检查和 busy timeout；业务写入使用 `synchronous=FULL`，运行期只读查询连接用于减少长会话锁竞争。旧式 `history.sqlite3` 与历史窗口不作为新版运行合同，也不会自动导入。
 
 请求级 Token 用量保存在独立的 `users/<user>/runtime/token_usage.sqlite3`，schema v1；没有所属会话的独立任务也进入该库，不因此创建或迁移主历史库。两份库都应按同一用户备份和恢复。
 

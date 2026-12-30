@@ -13,8 +13,8 @@ hero:
       text: 快速开始
       link: /guide/getting-started
     - theme: alt
-      text: v3.1.0 更新说明
-      link: /releases/release-3.1.0
+      text: v3.2.0 更新说明
+      link: /releases/release-3.2.0
     - theme: alt
       text: GitHub
       link: https://github.com/kesepain-KE/kemo-agent
@@ -85,8 +85,8 @@ import { withBase } from 'vitepress'
 
 <section class="home-section">
 
-## 当前稳定版 v3.1.0
-<p class="home-lead">记忆整理覆盖四层生命周期，热画像按来源版本分段失效；Token 消耗按请求独立记账，任务计划加入持久租约与会话写入锁。CardStream 升级 v11，网页历史、Bridge 移动接口与 App 会话重开同步完善。<a href="/releases/release-3.1.0">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.1.0">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。升级前请停写备份历史库与新增用量库，首次建档需选择陪伴或工作模式。</p>
+## 当前稳定版 v3.2.0
+<p class="home-lead">工具层统一到一份模型工具契约，file、shell、network 与全部内置插件的参数和返回结构收敛，模型可见的 Schema 描述精简；执行归因贯通根执行标识，工具执行与用量建立双向关联；隐藏会话保留用量归因，只在清除换代时解绑。CardStream 升级 v13，网页运行控制与能力市场安装同步收紧。<a href="/releases/release-3.2.0">查看完整更新说明</a>，或从 <a href="https://github.com/kesepain-KE/kemo-agent/releases/tag/v3.2.0">GitHub Release</a> 获取安装包、npm 分发包与容器镜像。升级前请停写备份历史库与用量库，首次建档需选择陪伴或工作模式。</p>
 
 </section>
 

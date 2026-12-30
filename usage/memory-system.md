@@ -28,7 +28,7 @@
 
 ## 存储、版本与控制水位
 
-3.1.0 的记忆数据库仍为 schema v6，权威存储为每用户独立的：
+3.2.0 的记忆数据库仍为 schema v6，权威存储为每用户独立的：
 
 ```text
 users/<user>/improve/memory.sqlite3
